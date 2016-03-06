@@ -1,0 +1,1 @@
+R.Ian is an completely open source robot, and as open hardware as possible. See the [project page on Hackaday.io](https://hackaday.io/project/9900-rian-simple-and-easy-built-robot-for-education), or [the french page on Nagashur.com](http://nagashur.com/blog/robotique/r-ian-un-robot-economique-pour-apprendre-a-programmer/).
