@@ -6,6 +6,9 @@ It is compact (less than 15cm in each direction), easy to 3D print (no supports,
 Everything is open-source, and the electronics is mostly open hardware. Most parts can be swapped for other equivalents easily.
 
 
+![The assembled and functional robot without a cover](http://nagashur.com/blog/wp-content/uploads/2016/03/R.Ian_assembled_functionnal_5324_800px.jpg)
+
+
 
 
 
