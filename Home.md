@@ -10,10 +10,9 @@ Everything is open-source, and the electronics is mostly open hardware. Most par
 
 # Parts list
 * 2x [FS90R (pololu)](https://www.pololu.com/product/2820) [(on Adafruit)](https://www.adafruit.com/products/2442) (5$ each)
-* 1x SG92R servomotor [(4$ at aliexpress)](http://www.aliexpress.com/item/free-shipping-Tower-Pro-robotic-Mini-Micro-9g-Servo-digital-SG92R-servos-and-parts-accessories/32321979045.html)
-* 1x Arduino nano (2$)
+* 1x SG92R servomotor [(4$ at aliexpress)](http://www.aliexpress.com/item/free-shipping-Tower-Pro-robotic-Mini-Micro-9g-Servo-digital-SG92R-servos-and-parts-accessories/32321979045.html) [(6$ on Adafruit)](https://www.adafruit.com/products/169)
+* 1x Arduino nano [(2$ on Aliexpress)](http://www.aliexpress.com/item/Freeshipping-1PCS-Nano-3-0-controller-compatible-with-arduino-nano-CH340-USB-driver-NO-CABLE/32243289960.html)
 * Sharp IR infrared rangefinder (GP2Y0A21YK0F)  [(10$ at pololu)](https://www.pololu.com/product/136) [(15$ at adafruit)](https://www.adafruit.com/products/164) [(5$ at aliexpress)](http://www.aliexpress.com/item/Sharp-IR-Sensor-GP2Y0A21YK0F-Measuring-Detecting-Distance-10-to-80cm-with-Cable-for-Arduino-233/32443783127.html?spm=2114.40010708.4.2.djuaeC)
-
 
 
 
