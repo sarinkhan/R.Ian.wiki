@@ -9,6 +9,7 @@ Everything is open-source, and the electronics is mostly open hardware. Most par
 ![The assembled and functional robot without a cover](http://nagashur.com/blog/wp-content/uploads/2016/03/R.Ian_assembled_functionnal_5324_800px.jpg)
 
 # Parts list
+## Bought parts
 * 2x [FS90R (pololu)](https://www.pololu.com/product/2820) [(on Adafruit)](https://www.adafruit.com/products/2442) (5$ each)
 * 1x SG92R servomotor [(4$ at aliexpress)](http://www.aliexpress.com/item/free-shipping-Tower-Pro-robotic-Mini-Micro-9g-Servo-digital-SG92R-servos-and-parts-accessories/32321979045.html) [(6$ on Adafruit)](https://www.adafruit.com/products/169)
 * 1x Arduino nano [(2$ on Aliexpress)](http://www.aliexpress.com/item/Freeshipping-1PCS-Nano-3-0-controller-compatible-with-arduino-nano-CH340-USB-driver-NO-CABLE/32243289960.html)
