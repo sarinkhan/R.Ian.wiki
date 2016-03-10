@@ -12,7 +12,10 @@ Everything is open-source, and the electronics is mostly open hardware. Most par
 * 2x [FS90R (pololu)](https://www.pololu.com/product/2820) [(on Adafruit)](https://www.adafruit.com/products/2442) (5$ each)
 * 1x SG92R servomotor [(4$ at aliexpress)](http://www.aliexpress.com/item/free-shipping-Tower-Pro-robotic-Mini-Micro-9g-Servo-digital-SG92R-servos-and-parts-accessories/32321979045.html) [(6$ on Adafruit)](https://www.adafruit.com/products/169)
 * 1x Arduino nano [(2$ on Aliexpress)](http://www.aliexpress.com/item/Freeshipping-1PCS-Nano-3-0-controller-compatible-with-arduino-nano-CH340-USB-driver-NO-CABLE/32243289960.html)
-* Sharp IR infrared rangefinder (GP2Y0A21YK0F)  [(10$ at pololu)](https://www.pololu.com/product/136) [(15$ at adafruit)](https://www.adafruit.com/products/164) [(5$ at aliexpress)](http://www.aliexpress.com/item/Sharp-IR-Sensor-GP2Y0A21YK0F-Measuring-Detecting-Distance-10-to-80cm-with-Cable-for-Arduino-233/32443783127.html?spm=2114.40010708.4.2.djuaeC)
+* Sharp IR infrared rangefinder (GP2Y0A21YK0F)  [(10$ at pololu)](https://www.pololu.com/product/136) [(15$ at adafruit)](https://www.adafruit.com/products/164) [(5$ at aliexpress)](http://www.aliexpress.com/item/Sharp-IR-Sensor-GP2Y0A21YK0F-Measuring-Detecting-Distance-10-to-80cm-with-Cable-for-Arduino-233/32443783127.html)
+* 1X step up 5V regulator [(U1V11F5 on pololu for 5$)](https://www.pololu.com/product/2562)
+* 1 Switch (0.2$ approximately)
+* 1 18650 Lipo Battery (buy a real one, not ultrafire) - 5-6$ each [(panasonic 3400mAh)](http://www.aliexpress.com/item/2PCS100-New-Original18650-3-7V-3400mah-NCR18650B-Lthium-Battery-Electronic-cigarette-Power-Tool-Battery-Plus/32322056305.html)
 
 
 
