@@ -23,6 +23,9 @@ Everything is open-source, and the electronics is mostly open hardware. Most par
 * 2x battery tabs - 1$
 * 3mm screws
 * 1x pivot wheel - 5$
+* A few WS2812 LED : 2$
+
+total : 43$
 
 ## Printed parts
 * 1x Chassis : 1$;
@@ -33,6 +36,9 @@ Everything is open-source, and the electronics is mostly open hardware. Most par
 * 1x battery charger holder : 0.2$
 * 1x body : 1$;
 * 1x sensor servo support : 0.2$
+total : 3.4$
+
+This makes a robot for less than 47$, with room for optimisation. It is also not the cheapest possible, with multiple sensors and added servos, or even the LED. The minimal version would remove the front servo, the IR sensor and the LED, reduce the cost to 37$.
 
 
 
