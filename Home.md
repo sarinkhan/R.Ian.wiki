@@ -19,7 +19,7 @@ Everything is open-source, and the electronics is mostly open hardware. Most par
 * 1x 18650 Lipo Battery (buy a real one, not ultrafire) - 5-6$ each [(panasonic 3400mAh)](http://www.aliexpress.com/item/2PCS100-New-Original18650-3-7V-3400mah-NCR18650B-Lthium-Battery-Electronic-cigarette-Power-Tool-Battery-Plus/32322056305.html)
 * 1x Lipo charger board - 2.5$ [(TP4056 at Aliexpress)](http://www.aliexpress.com/item/TP4056-Charge-And-Discharge-Protection-Module-Over-Current-Over-Voltage-Protection-18650-MicroUSB/32453637679.html)
 * 1x perfboard 5*7cm - 0.5$
-* 2x contact switches with levers - 1$/each
+* 2x [contact switches with levers](http://fr.aliexpress.com/item/2pcs-LEVER-ROLLER-LIMIT-MICRO-SWITCH-250VAC-10A/32444315174.html?detailNewVersion=1) - 1$/each
 * 2x battery tabs - 1$
 * 3mm screws
 * 1x pivot wheel - 5$
